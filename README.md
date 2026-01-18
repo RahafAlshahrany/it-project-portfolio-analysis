@@ -1,22 +1,25 @@
-# IT Project Portfolio Analysis
+# IT Project Portfolio Analysis (PMO Style)
 
-This project presents an end-to-end analysis of a project management portfolio using Python.
+End-to-end portfolio analysis using Python to evaluate project value, delivery health, and governance signals.
 
-## Key Features
-- Project cost and benefit analysis
-- Completion and status analysis
-- Schedule Performance Index (SPI) – proxy
-- Cost Performance Index (CPI) – proxy
-- Portfolio-level KPIs and executive insights
+## What’s inside
+- Portfolio KPIs (Cost, Benefit, Completion)
+- Status analysis (Completed / In Progress / On Hold / Cancelled)
+- Benefit-to-Cost ratio analysis
+- SPI & CPI indicators (Proxy, due to limited EVM fields)
+- Executive Insights & Recommendations
 
-## Tools & Technologies
-- Python
-- Pandas
+## Tools
+- Python (Pandas)
 - Matplotlib
 - Google Colab
 
 ## Dataset
-Project Management Dataset (uploaded CSV file)
+PMO  Projects Dataset (CSV uploaded in this repository)
 
-## Notes
-SPI and CPI are calculated as proxy indicators due to the absence of detailed Earned Value (PV and AC) data.
+## Note on SPI/CPI
+The dataset doesn’t include full Earned Value Management time-series fields (PV and AC).
+- CPI (Proxy) = EV% derived from Completion%
+- SPI (Proxy) = EV% / Planned% (time-based), using Start/End dates and the Year/Month snapshot
+
+
